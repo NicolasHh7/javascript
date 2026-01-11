@@ -1,0 +1,54 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body, .content, .combustivel{
+    display: flex;
+}
+#combustivel-gasolina, #combustivel-alcool, .calcular, .resultado{
+    padding: 10px;
+    border-radius: 5px;
+}
+#combustivel-gasolina, #combustivel-alcool{
+    padding: 10px;
+    border-radius: 5px;
+    border: 2px solid rgb(173, 173, 173);
+}
+.combustivel{
+    gap: 10px;
+}
+.resultado{
+    background-color: rgb(0, 255, 0);
+    color: rgb(0, 51, 0);
+    font-weight: bold;
+    width: 100%;
+    border-radius: 5px;
+
+}
+body{
+    justify-content: center;
+    align-items: center;
+    margin-top: 9vw;
+    background-color: rgb(57, 57, 253);
+}
+.content, .combustivel{
+    flex-direction: column;
+}
+.content{
+    gap: 20px;
+    border: 2px solid rgb(173, 173, 173);
+    box-shadow: 0 0 4px 2px rgb(173, 173, 173);
+    padding:50px;
+    width: 400px;
+    border-radius: 5px;
+    background-color: aliceblue;
+}
+button{
+    background-color: blue;
+    border: none;
+    color: white;
+    width: 100px;
+}

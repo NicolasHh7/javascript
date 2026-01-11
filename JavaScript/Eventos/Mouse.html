@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Os Olhos da Bruxa</title>
+    <style>
+        body {
+            background-color: rgb(0, 34, 34);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            overflow: hidden;
+        }
+
+        .face {
+            display: flex;
+            gap: 30px;
+        }
+
+        .olhoLeft, .olhoRight {
+            background-color: white;
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            position: relative; 
+            overflow: hidden;
+            border: 4px solid #000;
+        }
+
+        /* Usei CLASSE para que o script encontre ambas */
+        .pupila {
+            background-color: black;
+            border-radius: 50%;
+            width: 80px; 
+            height: 80px;
+            position: absolute;
+            
+            /* Centralização inicial */
+            top: 50%;
+            left: 50%;
+            /* O transform será atualizado pelo JS, então começamos com o ajuste de centro */
+            margin-top: -40px;
+            margin-left: -40px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="face">
+        <div class="olhoLeft">
+            <div class="pupila"></div>
+        </div>
+        <div class="olhoRight">
+            <div class="pupila"></div>
+        </div>
+    </div>
+
+    <script>
+        // Selecionamos pela CLASSE .pupila
+        const pupilas = document.querySelectorAll('.pupila');
+
+        window.addEventListener('mousemove', (event) => {
+            // Pegamos a posição do mouse
+            let x = event.clientX;
+            let y = event.clientY;
+
+            pupilas.forEach(pupila => {
+                // Cálculo de proporção para a pupila não sair do olho de 300px
+                // Multiplicamos por 150 (metade do olho) para dar amplitude ao movimento
+                let moverX = (x / window.innerWidth) * 150 - 75; 
+                let moverY = (y / window.innerHeight) * 150 - 75;
+
+                pupila.style.transform = `translate(${moverX}px, ${moverY}px)`;
+            });
+        });
+    </script>
+
+</body>
+</html>

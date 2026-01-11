@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #content{
+            width: 20px;
+            background-color: black;
+        }
+        
+    </style>
+</head>
+<body>
+    <div id="content" >
+        oi
+    </div>
+    <script>
+       const div = document.getElementById('content');
+
+// Precisamos de dois eixos para não confundir os movimentos
+let posX = 0; // Horizontal
+let posY = 0; // Vertical
+
+window.addEventListener('keydown', (event) => {
+    if (event.key === "ArrowRight") {
+        posX += 10;
+        div.style.marginLeft = posX + "px";
+    } 
+    else if (event.key === "ArrowLeft") {
+        posX -= 10;
+        div.style.marginLeft = posX + "px"; // Alteramos a mesma margem para voltar
+    } 
+    else if (event.key === "ArrowUp") {
+        posY -= 10;
+        div.style.marginTop = posY + "px";
+    } 
+    else if (event.key === "ArrowDown") {
+        posY += 10;
+        div.style.marginTop = posY + "px";
+    } 
+    // Removi o alert para não interromper seu fluxo de pensamento
+});
+
+
+        //Garantir que vai funcionar na maioria nos navegadores
+        
+    </script>
+</body>
+</html>

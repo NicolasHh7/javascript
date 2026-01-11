@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+  
+        header {
+            display: grid;
+            
+            /* Definimos 4 colunas: 3 fixas de 50px e 1 que cresce */
+            grid-template-columns: 300px 1fr 300px;
+            /* Definimos 2 linhas */
+            
+            /* O Mapa: A busca ocupará as duas colunas do meio e a imagem/coluna3 as laterais */
+            /* Usamos o '.' para indicar uma célula vazia se necessário, ou repetimos o nome */
+            grid-template-areas: 
+                "img    search  column3"
+                "img    search  column3";
+            
+            padding: 20px;
+            text-align: center;
+
+            gap: 15px;
+        }
+
+        /* Atribuição das áreas */
+        .img { grid-area: img; }
+        .search { grid-area: search; }
+        .column3 { grid-area: column3; }
+
+        input{
+            width: 100%;
+        }
+        ul{
+            list-style: none;
+        }
+        .search{
+            background-color: blueviolet;
+        }
+        .column3{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+            background-color: blue;
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <img src="https://logodownload.org/wp-content/uploads/2016/08/mercado-livre-logo-8.png" class="img" width="200" alt="Icon-MercadoLivre">
+        
+        <div class="search">
+            <div class="box-busca">
+                <input type="text" name="buscar" placeholder="Buscar produtos, marcas e muito mais...">
+            </div>
+            <ul>
+                <li>oioio</li>
+            </ul>
+        </div>
+
+        <div class="column3">
+            <div class="vale">
+                <p>VALE-TROCA</p>
+            </div>
+            <p>ADICIONE AO SEUS PRESENTES</p>
+        </div>
+    </header>
+
+    <script>
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+body {
+    background-color: #222; /* Fundo neutro */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+}
+
+#frente {
+    max-width: 90vw;    /* Não deixa passar da largura da tela */
+    max-height: 70vh;   /* Não deixa passar da altura da tela */
+    display: block;
+    margin-bottom: 20px;
+    border: 2px solid white;
+    border-radius: 8px;
+    /* Garante que a imagem inteira apareça sem cortes */
+    object-fit: contain; 
+}
+
+button {
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 16px;
+    background-color: #fff;
+    border: none;
+    border-radius: 5px;
+}
